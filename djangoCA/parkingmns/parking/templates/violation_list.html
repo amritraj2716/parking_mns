@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Violations</title>
+</head>
+<body>
+<h2>Violation Records</h2>
+<table border="1">
+<tr><th>ID</th><th>Vehicle No</th><th>Issue</th></tr>
+{% for v in violations %}
+<tr>
+<td>{{ v.id }}</td>
+<td>{{ v.vehicle_no }}</td>
+<td>{{ v.issue }}</td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>

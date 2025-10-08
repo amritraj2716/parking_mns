@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registered Vehicles</title>
+</head>
+<body>
+<h2>Vehicle List</h2>
+<table border="1">
+<tr><th>ID</th><th>Owner</th><th>Vehicle No</th><th>Slot</th></tr>
+{% for v in vehicles %}
+<tr>
+<td>{{ v.id }}</td>
+<td>{{ v.owner }}</td>
+<td>{{ v.vehicle_no }}</td>
+<td>{{ v.slot }}</td>
+</tr>
+{% endfor %}
+</table>
+<br>
+<a href="/add/">Add Vehicle</a>
+</body>
+</html>

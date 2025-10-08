@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Vehicle</title>
+</head>
+<body>
+<h2>Add New Vehicle</h2>
+<form method="POST">
+{% csrf_token %}
+Owner: <input type="text" name="owner"><br><br>
+Vehicle No: <input type="text" name="vehicle_no"><br><br>
+Slot: <input type="text" name="slot"><br><br>
+<button type="submit">Add Vehicle</button>
+</form>
+<br>
+<a href="/vehicles/">Back to List</a>
+</body>
+</html>
